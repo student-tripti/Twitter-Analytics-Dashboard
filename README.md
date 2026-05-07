@@ -30,4 +30,5 @@ The dashboard analyzes:
 - Hashtag Clicks
 
 ## Dashboard Screenshot
-(Add your dashboard screenshot here)
+(<img width="1920" height="1080" alt="Dashboard" src="https://github.com/user-attachments/assets/e08c92ef-490d-41b8-b2d5-deb46fea957a" />
+)
